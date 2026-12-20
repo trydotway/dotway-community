@@ -1,0 +1,35 @@
+name: Feature idea
+description: Explain a user need or suggest a documentation improvement.
+title: "[Idea]: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This is a public conversation. Use synthetic examples and omit personal or confidential information.
+        An idea is not a commitment to a feature or release date.
+  - type: textarea
+    id: need
+    attributes:
+      label: What are you trying to do?
+      description: Describe the user need and why the current behavior makes it difficult.
+    validations:
+      required: true
+  - type: textarea
+    id: outcome
+    attributes:
+      label: Desired outcome
+      description: Describe the result you would like, including a documentation correction if relevant.
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: Optional constraints or alternatives
+      description: Keep examples public and synthetic.
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: Public idea check
+      options:
+        - label: I removed confidential and personal information and checked for similar ideas.
+          required: true
